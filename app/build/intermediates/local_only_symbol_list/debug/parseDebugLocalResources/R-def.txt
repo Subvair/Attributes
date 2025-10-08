@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+id btn_bg_green
+id btn_bg_red
+id btn_size_14
+id btn_size_24
+id btn_txt_black
+id btn_txt_white
+id edit_text
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
